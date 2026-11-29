@@ -7,10 +7,7 @@
           "LINK"
         ],
         "short": [
-          "HYPE",
-          "TRX",
-          "WLD",
-          "ZEC"
+          "WLD"
         ]
       },
       "long": [],
@@ -22,6 +19,7 @@
         "DOGE",
         "ENA",
         "ETH",
+        "HYPE",
         "ONDO",
         "SOL",
         "SUI",
@@ -29,7 +27,8 @@
         "UNI",
         "VIRTUAL",
         "WLFI",
-        "XRP"
+        "XRP",
+        "ZEC"
       ]
     },
     "RSI OB/OS": {
