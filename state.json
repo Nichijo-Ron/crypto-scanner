@@ -3,12 +3,12 @@
   "scans": {
     "เหรียญหลัก 1h": {
       "near": {
-        "long": [
-          "ONDO"
-        ],
+        "long": [],
         "short": []
       },
-      "long": [],
+      "long": [
+        "ONDO"
+      ],
       "short": [
         "ADA",
         "AVAX",
