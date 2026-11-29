@@ -4,11 +4,11 @@
     "เหรียญหลัก 1h": {
       "near": {
         "long": [],
-        "short": []
+        "short": [
+          "ONDO"
+        ]
       },
-      "long": [
-        "ONDO"
-      ],
+      "long": [],
       "short": [
         "ADA",
         "AVAX",
