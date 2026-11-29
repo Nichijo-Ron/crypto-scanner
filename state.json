@@ -5,6 +5,7 @@
       "near": {
         "long": [],
         "short": [
+          "LINK",
           "ONDO"
         ]
       },
@@ -18,7 +19,6 @@
         "ENA",
         "ETH",
         "HYPE",
-        "LINK",
         "SOL",
         "SUI",
         "TAO",
