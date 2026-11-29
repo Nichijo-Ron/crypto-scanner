@@ -3,7 +3,9 @@
   "scans": {
     "เหรียญหลัก 1h": {
       "near": {
-        "long": [],
+        "long": [
+          "ONDO"
+        ],
         "short": []
       },
       "long": [],
@@ -17,7 +19,6 @@
         "ETH",
         "HYPE",
         "LINK",
-        "ONDO",
         "SOL",
         "SUI",
         "TAO",
