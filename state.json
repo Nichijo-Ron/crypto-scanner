@@ -37,22 +37,7 @@
         "1d": []
       },
       "os": {
-        "1h": [
-          "ADA",
-          "AVAX",
-          "BNB",
-          "BTC",
-          "ENA",
-          "ETH",
-          "ONDO",
-          "SUI",
-          "TAO",
-          "TRX",
-          "UNI",
-          "VIRTUAL",
-          "XRP",
-          "ZEC"
-        ],
+        "1h": [],
         "4h": [
           "WLFI"
         ],
