@@ -6,15 +6,14 @@
         "long": [
           "ADA",
           "AVAX",
+          "ENA",
           "ETH",
           "LINK",
           "SUI",
           "UNI",
           "VIRTUAL"
         ],
-        "short": [
-          "ENA"
-        ]
+        "short": []
       },
       "long": [
         "BNB",
@@ -35,7 +34,9 @@
     },
     "RSI OB/OS": {
       "ob": {
-        "1h": [],
+        "1h": [
+          "HYPE"
+        ],
         "4h": [],
         "1d": []
       },
