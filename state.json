@@ -6,9 +6,7 @@
         "long": [
           "LINK"
         ],
-        "short": [
-          "WLD"
-        ]
+        "short": []
       },
       "long": [],
       "short": [
@@ -24,8 +22,10 @@
         "SOL",
         "SUI",
         "TAO",
+        "TRX",
         "UNI",
         "VIRTUAL",
+        "WLD",
         "WLFI",
         "XRP",
         "ZEC"
