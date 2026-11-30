@@ -10,7 +10,7 @@
         "short": [
           "ADA",
           "AVAX",
-          "LINK",
+          "ENA",
           "UNI"
         ]
       },
@@ -26,6 +26,7 @@
         "ZEC"
       ],
       "short": [
+        "LINK",
         "ONDO",
         "TRX",
         "VIRTUAL",
