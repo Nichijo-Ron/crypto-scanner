@@ -3,12 +3,14 @@
   "scans": {
     "เหรียญหลัก 1h": {
       "near": {
-        "long": [],
+        "long": [
+          "HYPE",
+          "WLD"
+        ],
         "short": [
           "BNB",
           "ETH",
           "SOL",
-          "WLD",
           "XRP"
         ]
       },
