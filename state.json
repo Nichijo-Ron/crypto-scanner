@@ -5,11 +5,11 @@
       "near": {
         "long": [
           "ENA",
+          "SUI",
           "WLD"
         ],
         "short": [
           "ADA",
-          "AVAX",
           "UNI",
           "VIRTUAL"
         ]
@@ -21,12 +21,12 @@
         "ETH",
         "HYPE",
         "SOL",
-        "SUI",
         "TAO",
         "XRP",
         "ZEC"
       ],
       "short": [
+        "AVAX",
         "LINK",
         "ONDO",
         "TRX",
