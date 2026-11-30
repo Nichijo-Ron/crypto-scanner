@@ -4,11 +4,12 @@
     "เหรียญหลัก 1h": {
       "near": {
         "long": [
-          "SUI",
-          "WLD",
-          "XRP"
+          "WLD"
         ],
-        "short": []
+        "short": [
+          "SUI",
+          "XRP"
+        ]
       },
       "long": [
         "BNB",
