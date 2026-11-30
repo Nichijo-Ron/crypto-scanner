@@ -4,19 +4,20 @@
     "เหรียญหลัก 1h": {
       "near": {
         "long": [
-          "BNB",
-          "BTC",
-          "DOGE",
-          "HYPE",
-          "SOL",
-          "TAO"
-        ],
-        "short": [
           "SUI",
-          "WLD"
-        ]
+          "WLD",
+          "XRP"
+        ],
+        "short": []
       },
       "long": [
+        "BNB",
+        "BTC",
+        "DOGE",
+        "ETH",
+        "HYPE",
+        "SOL",
+        "TAO",
         "ZEC"
       ],
       "short": [
@@ -38,7 +39,9 @@
         "1d": []
       },
       "os": {
-        "1h": [],
+        "1h": [
+          "WLFI"
+        ],
         "4h": [
           "WLFI"
         ],
