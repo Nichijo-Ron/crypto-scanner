@@ -36,9 +36,11 @@
       "ob": {
         "1h": [
           "ADA",
+          "AVAX",
           "DOGE",
           "ENA",
-          "ZEC"
+          "SUI",
+          "UNI"
         ],
         "4h": [
           "ZEC"
