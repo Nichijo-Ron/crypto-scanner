@@ -4,31 +4,28 @@
     "เหรียญหลัก 1h": {
       "near": {
         "long": [
-          "ADA",
-          "LINK",
-          "SOL",
-          "SUI",
-          "VIRTUAL"
-        ],
-        "short": [
           "BNB",
           "ETH",
+          "LINK",
           "ONDO",
-          "TAO",
           "XRP"
-        ]
+        ],
+        "short": []
       },
       "long": [
+        "ADA",
         "AVAX",
         "DOGE",
         "ENA",
         "HYPE",
+        "SOL",
+        "SUI",
         "UNI",
+        "VIRTUAL",
         "WLD",
         "ZEC"
       ],
       "short": [
-        "BTC",
         "TRX",
         "WLFI"
       ]
@@ -38,7 +35,9 @@
         "1h": [
           "ZEC"
         ],
-        "4h": [],
+        "4h": [
+          "ZEC"
+        ],
         "1d": []
       },
       "os": {
@@ -46,11 +45,13 @@
           "TRX"
         ],
         "4h": [
+          "TRX",
           "WLFI"
         ],
         "1d": [
           "BTC",
           "ETH",
+          "TRX",
           "VIRTUAL",
           "WLFI"
         ]
