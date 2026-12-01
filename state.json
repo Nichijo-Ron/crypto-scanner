@@ -5,6 +5,7 @@
       "near": {
         "long": [],
         "short": [
+          "TRX",
           "WLFI"
         ]
       },
@@ -28,9 +29,7 @@
         "XRP",
         "ZEC"
       ],
-      "short": [
-        "TRX"
-      ]
+      "short": []
     },
     "RSI OB/OS": {
       "ob": {
