@@ -3,10 +3,9 @@
   "scans": {
     "เหรียญหลัก 1h": {
       "near": {
-        "long": [
-          "LINK"
-        ],
+        "long": [],
         "short": [
+          "LINK",
           "TRX"
         ]
       },
