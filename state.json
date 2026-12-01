@@ -3,10 +3,10 @@
   "scans": {
     "เหรียญหลัก 1h": {
       "near": {
-        "long": [
+        "long": [],
+        "short": [
           "WLFI"
-        ],
-        "short": []
+        ]
       },
       "long": [
         "ADA",
@@ -36,10 +36,6 @@
       "ob": {
         "1h": [
           "ADA",
-          "AVAX",
-          "DOGE",
-          "ENA",
-          "SUI",
           "UNI"
         ],
         "4h": [
