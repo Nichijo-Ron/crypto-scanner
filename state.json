@@ -10,7 +10,9 @@
           "ONDO",
           "XRP"
         ],
-        "short": []
+        "short": [
+          "BTC"
+        ]
       },
       "long": [
         "ADA",
@@ -26,15 +28,14 @@
         "ZEC"
       ],
       "short": [
+        "TAO",
         "TRX",
         "WLFI"
       ]
     },
     "RSI OB/OS": {
       "ob": {
-        "1h": [
-          "ZEC"
-        ],
+        "1h": [],
         "4h": [
           "ZEC"
         ],
