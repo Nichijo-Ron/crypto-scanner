@@ -5,6 +5,7 @@
       "near": {
         "long": [],
         "short": [
+          "TRX",
           "WLFI"
         ]
       },
@@ -28,25 +29,17 @@
         "XRP",
         "ZEC"
       ],
-      "short": [
-        "TRX"
-      ]
+      "short": []
     },
     "RSI OB/OS": {
       "ob": {
-        "1h": [
-          "ADA",
-          "BTC"
-        ],
-        "4h": [
-          "ZEC"
-        ],
+        "1h": [],
+        "4h": [],
         "1d": []
       },
       "os": {
         "1h": [],
         "4h": [
-          "TRX",
           "WLFI"
         ],
         "1d": [
