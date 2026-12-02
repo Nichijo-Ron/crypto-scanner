@@ -4,6 +4,9 @@
     "เหรียญหลัก 1h": {
       "near": {
         "long": [
+          "BNB",
+          "ENA",
+          "SUI",
           "TAO",
           "TRX",
           "UNI",
@@ -13,11 +16,7 @@
           "DOGE"
         ]
       },
-      "long": [
-        "BNB",
-        "ENA",
-        "SUI"
-      ],
+      "long": [],
       "short": [
         "ADA",
         "AVAX",
