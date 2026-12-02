@@ -6,12 +6,11 @@
         "long": [
           "ADA",
           "ETH",
-          "SOL"
+          "ONDO",
+          "VIRTUAL"
         ],
         "short": [
-          "BTC",
-          "ONDO",
-          "VIRTUAL",
+          "AVAX",
           "XRP"
         ]
       },
@@ -24,7 +23,7 @@
         "UNI"
       ],
       "short": [
-        "AVAX",
+        "BTC",
         "HYPE",
         "LINK",
         "TAO",
