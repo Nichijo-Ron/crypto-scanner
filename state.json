@@ -7,6 +7,7 @@
           "DOGE",
           "SUI",
           "TAO",
+          "TRX",
           "VIRTUAL"
         ],
         "short": [
@@ -17,7 +18,6 @@
       "long": [
         "BNB",
         "ENA",
-        "TRX",
         "UNI"
       ],
       "short": [
