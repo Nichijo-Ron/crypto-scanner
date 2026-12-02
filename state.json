@@ -6,17 +6,18 @@
         "long": [
           "BNB",
           "ENA",
-          "SUI",
           "TAO",
-          "TRX",
-          "UNI",
           "VIRTUAL"
         ],
         "short": [
-          "DOGE"
+          "DOGE",
+          "SUI",
+          "UNI"
         ]
       },
-      "long": [],
+      "long": [
+        "TRX"
+      ],
       "short": [
         "ADA",
         "AVAX",
