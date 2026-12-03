@@ -38,7 +38,6 @@
       },
       "os": {
         "1h": [
-          "ADA",
           "AVAX",
           "BNB",
           "BTC",
@@ -48,11 +47,8 @@
           "LINK",
           "ONDO",
           "SOL",
-          "SUI",
           "TAO",
           "UNI",
-          "WLD",
-          "WLFI",
           "XRP",
           "ZEC"
         ],
