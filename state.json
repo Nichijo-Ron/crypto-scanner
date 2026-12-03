@@ -5,10 +5,11 @@
       "near": {
         "long": [],
         "short": [
-          "ENA"
+          "VIRTUAL"
         ]
       },
       "long": [
+        "ENA",
         "TRX"
       ],
       "short": [
@@ -25,7 +26,6 @@
         "SUI",
         "TAO",
         "UNI",
-        "VIRTUAL",
         "WLD",
         "WLFI",
         "XRP",
@@ -40,7 +40,8 @@
       },
       "os": {
         "1h": [
-          "ADA"
+          "ADA",
+          "HYPE"
         ],
         "4h": [
           "WLFI"
