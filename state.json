@@ -3,29 +3,28 @@
   "scans": {
     "เหรียญหลัก 1h": {
       "near": {
-        "long": [
-          "VIRTUAL"
-        ],
+        "long": [],
         "short": [
-          "ENA"
+          "AVAX",
+          "BNB",
+          "BTC",
+          "ETH",
+          "SOL",
+          "SUI"
         ]
       },
       "long": [],
       "short": [
         "ADA",
-        "AVAX",
-        "BNB",
-        "BTC",
         "DOGE",
-        "ETH",
+        "ENA",
         "HYPE",
         "LINK",
         "ONDO",
-        "SOL",
-        "SUI",
         "TAO",
         "TRX",
         "UNI",
+        "VIRTUAL",
         "WLD",
         "WLFI",
         "XRP",
@@ -39,7 +38,24 @@
         "1d": []
       },
       "os": {
-        "1h": [],
+        "1h": [
+          "ADA",
+          "AVAX",
+          "BNB",
+          "BTC",
+          "DOGE",
+          "ETH",
+          "HYPE",
+          "LINK",
+          "ONDO",
+          "SOL",
+          "SUI",
+          "TAO",
+          "TRX",
+          "UNI",
+          "XRP",
+          "ZEC"
+        ],
         "4h": [
           "WLFI"
         ],
