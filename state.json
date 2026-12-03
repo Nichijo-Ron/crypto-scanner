@@ -7,12 +7,8 @@
           "HYPE"
         ],
         "short": [
-          "ADA",
           "AVAX",
-          "BNB",
-          "BTC",
           "DOGE",
-          "ENA",
           "ETH",
           "LINK",
           "ONDO",
@@ -20,15 +16,19 @@
           "SUI",
           "TAO",
           "UNI",
-          "VIRTUAL",
-          "WLD"
+          "VIRTUAL"
         ]
       },
       "long": [
         "ZEC"
       ],
       "short": [
+        "ADA",
+        "BNB",
+        "BTC",
+        "ENA",
         "TRX",
+        "WLD",
         "WLFI",
         "XRP"
       ]
@@ -43,7 +43,8 @@
       },
       "os": {
         "1h": [
-          "TRX"
+          "TRX",
+          "XRP"
         ],
         "4h": [
           "TRX",
