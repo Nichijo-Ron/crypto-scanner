@@ -3,10 +3,10 @@
   "scans": {
     "เหรียญหลัก 1h": {
       "near": {
-        "long": [],
-        "short": [
+        "long": [
           "VIRTUAL"
-        ]
+        ],
+        "short": []
       },
       "long": [
         "ENA",
@@ -40,7 +40,6 @@
       },
       "os": {
         "1h": [
-          "ADA",
           "HYPE"
         ],
         "4h": [
