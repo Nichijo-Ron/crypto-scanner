@@ -6,11 +6,11 @@
         "long": [
           "VIRTUAL"
         ],
-        "short": []
+        "short": [
+          "ENA"
+        ]
       },
-      "long": [
-        "ENA"
-      ],
+      "long": [],
       "short": [
         "ADA",
         "AVAX",
