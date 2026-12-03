@@ -4,13 +4,13 @@
     "เหรียญหลัก 1h": {
       "near": {
         "long": [
+          "TRX",
           "VIRTUAL"
         ],
         "short": []
       },
       "long": [
-        "ENA",
-        "TRX"
+        "ENA"
       ],
       "short": [
         "ADA",
