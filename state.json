@@ -10,9 +10,7 @@
           "ENA",
           "ETH",
           "HYPE",
-          "LINK",
-          "SUI",
-          "TRX"
+          "LINK"
         ]
       },
       "long": [
@@ -24,7 +22,9 @@
         "BTC",
         "ONDO",
         "SOL",
+        "SUI",
         "TAO",
+        "TRX",
         "UNI",
         "VIRTUAL",
         "WLD",
@@ -40,7 +40,9 @@
       },
       "os": {
         "1h": [
-          "WLFI"
+          "UNI",
+          "WLFI",
+          "XRP"
         ],
         "4h": [
           "WLFI",
