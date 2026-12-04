@@ -40,12 +40,9 @@
       },
       "os": {
         "1h": [
-          "WLFI",
-          "XRP"
+          "WLFI"
         ],
         "4h": [
-          "BTC",
-          "TRX",
           "WLFI",
           "XRP"
         ],
