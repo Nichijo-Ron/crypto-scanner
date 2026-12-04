@@ -3,9 +3,7 @@
   "scans": {
     "เหรียญหลัก 1h": {
       "near": {
-        "long": [
-          "SUI"
-        ],
+        "long": [],
         "short": [
           "AVAX",
           "DOGE",
@@ -15,6 +13,7 @@
           "LINK",
           "ONDO",
           "SOL",
+          "SUI",
           "TAO",
           "UNI",
           "VIRTUAL"
