@@ -9,8 +9,7 @@
           "DOGE",
           "ENA",
           "ETH",
-          "HYPE",
-          "LINK"
+          "HYPE"
         ]
       },
       "long": [
@@ -20,6 +19,7 @@
         "ADA",
         "BNB",
         "BTC",
+        "LINK",
         "ONDO",
         "SOL",
         "SUI",
@@ -40,6 +40,11 @@
       },
       "os": {
         "1h": [
+          "BNB",
+          "BTC",
+          "SOL",
+          "TAO",
+          "TRX",
           "UNI",
           "WLFI",
           "XRP"
