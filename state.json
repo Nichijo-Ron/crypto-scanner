@@ -14,8 +14,7 @@
           "ONDO",
           "SOL",
           "SUI",
-          "TAO",
-          "VIRTUAL"
+          "TAO"
         ]
       },
       "long": [
@@ -27,6 +26,7 @@
         "BTC",
         "TRX",
         "UNI",
+        "VIRTUAL",
         "WLD",
         "WLFI",
         "XRP"
@@ -40,7 +40,8 @@
       },
       "os": {
         "1h": [
-          "WLFI"
+          "WLFI",
+          "XRP"
         ],
         "4h": [
           "BTC",
