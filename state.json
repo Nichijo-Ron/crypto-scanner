@@ -3,9 +3,7 @@
   "scans": {
     "เหรียญหลัก 1h": {
       "near": {
-        "long": [
-          "TRX"
-        ],
+        "long": [],
         "short": [
           "AVAX",
           "DOGE",
@@ -13,10 +11,9 @@
           "ETH",
           "HYPE",
           "LINK",
-          "ONDO",
-          "SOL",
           "SUI",
-          "TAO"
+          "TAO",
+          "TRX"
         ]
       },
       "long": [
@@ -26,6 +23,8 @@
         "ADA",
         "BNB",
         "BTC",
+        "ONDO",
+        "SOL",
         "UNI",
         "VIRTUAL",
         "WLD",
