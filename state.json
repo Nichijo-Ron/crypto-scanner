@@ -4,9 +4,7 @@
     "เหรียญหลัก 1h": {
       "near": {
         "long": [],
-        "short": [
-          "ENA"
-        ]
+        "short": []
       },
       "long": [],
       "short": [
@@ -15,6 +13,7 @@
         "BNB",
         "BTC",
         "DOGE",
+        "ENA",
         "ETH",
         "HYPE",
         "LINK",
@@ -38,9 +37,7 @@
         "1d": []
       },
       "os": {
-        "1h": [
-          "WLFI"
-        ],
+        "1h": [],
         "4h": [
           "ADA",
           "AVAX",
