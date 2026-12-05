@@ -38,26 +38,13 @@
       },
       "os": {
         "1h": [
-          "ADA",
-          "AVAX",
           "BNB",
           "BTC",
           "DOGE",
-          "ENA",
           "ETH",
-          "HYPE",
-          "LINK",
-          "ONDO",
-          "SOL",
-          "SUI",
-          "TAO",
           "TRX",
-          "UNI",
           "VIRTUAL",
-          "WLD",
-          "WLFI",
-          "XRP",
-          "ZEC"
+          "WLFI"
         ],
         "4h": [
           "ADA",
