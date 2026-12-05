@@ -38,8 +38,11 @@
       },
       "os": {
         "1h": [
+          "BTC",
           "DOGE",
+          "ETH",
           "TRX",
+          "VIRTUAL",
           "WLFI"
         ],
         "4h": [
