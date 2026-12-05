@@ -42,8 +42,11 @@
           "DOGE",
           "ETH",
           "LINK",
+          "ONDO",
+          "SOL",
           "TRX",
           "VIRTUAL",
+          "WLD",
           "WLFI"
         ],
         "4h": [
@@ -56,6 +59,7 @@
           "LINK",
           "ONDO",
           "SOL",
+          "SUI",
           "TAO",
           "TRX",
           "UNI",
