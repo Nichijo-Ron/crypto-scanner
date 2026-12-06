@@ -8,8 +8,8 @@
           "VIRTUAL"
         ],
         "short": [
-          "WLFI",
-          "ZEC"
+          "LINK",
+          "WLFI"
         ]
       },
       "long": [
@@ -29,7 +29,9 @@
         "WLD",
         "XRP"
       ],
-      "short": []
+      "short": [
+        "ZEC"
+      ]
     },
     "RSI OB/OS": {
       "ob": {
