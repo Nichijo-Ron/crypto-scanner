@@ -5,7 +5,7 @@
       "near": {
         "long": [],
         "short": [
-          "SOL"
+          "HYPE"
         ]
       },
       "long": [],
@@ -17,7 +17,6 @@
         "DOGE",
         "ENA",
         "ETH",
-        "HYPE",
         "LINK",
         "ONDO",
         "SUI",
@@ -38,9 +37,7 @@
         "1d": []
       },
       "os": {
-        "1h": [
-          "WLFI"
-        ],
+        "1h": [],
         "4h": [
           "BNB",
           "BTC",
