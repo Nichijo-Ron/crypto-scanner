@@ -37,15 +37,14 @@
         "1d": []
       },
       "os": {
-        "1h": [],
+        "1h": [
+          "WLFI"
+        ],
         "4h": [
           "BNB",
           "BTC",
           "DOGE",
           "ETH",
-          "LINK",
-          "ONDO",
-          "TAO",
           "TRX",
           "VIRTUAL",
           "WLFI",
