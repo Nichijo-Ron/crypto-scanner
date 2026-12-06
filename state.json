@@ -4,9 +4,7 @@
     "เหรียญหลัก 1h": {
       "near": {
         "long": [],
-        "short": [
-          "HYPE"
-        ]
+        "short": []
       },
       "long": [],
       "short": [
@@ -39,14 +37,9 @@
       "os": {
         "1h": [],
         "4h": [
-          "BNB",
           "BTC",
-          "DOGE",
-          "ETH",
           "TRX",
-          "VIRTUAL",
-          "WLFI",
-          "XRP"
+          "WLFI"
         ],
         "1d": [
           "ADA",
