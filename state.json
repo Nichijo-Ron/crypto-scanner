@@ -4,10 +4,10 @@
     "เหรียญหลัก 1h": {
       "near": {
         "long": [
+          "LINK",
           "VIRTUAL"
         ],
         "short": [
-          "LINK",
           "WLFI",
           "ZEC"
         ]
