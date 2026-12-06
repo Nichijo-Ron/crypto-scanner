@@ -5,10 +5,12 @@
       "near": {
         "long": [
           "TRX",
-          "VIRTUAL",
-          "WLFI"
+          "VIRTUAL"
         ],
-        "short": []
+        "short": [
+          "WLFI",
+          "ZEC"
+        ]
       },
       "long": [
         "ADA",
@@ -27,9 +29,7 @@
         "WLD",
         "XRP"
       ],
-      "short": [
-        "ZEC"
-      ]
+      "short": []
     },
     "RSI OB/OS": {
       "ob": {
