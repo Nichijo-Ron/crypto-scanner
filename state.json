@@ -4,26 +4,29 @@
     "เหรียญหลัก 1h": {
       "near": {
         "long": [
-          "BTC",
-          "ETH",
-          "WLD",
-          "XRP"
-        ],
-        "short": [
           "AVAX",
           "BNB",
           "ENA",
-          "ONDO",
           "TAO",
           "UNI"
+        ],
+        "short": [
+          "ONDO",
+          "WLFI"
         ]
       },
       "long": [
         "ADA",
+        "BTC",
         "DOGE",
+        "ETH",
+        "LINK",
         "SOL",
+        "SUI",
         "TRX",
-        "WLFI"
+        "VIRTUAL",
+        "WLD",
+        "XRP"
       ],
       "short": [
         "HYPE",
