@@ -13,7 +13,6 @@
           "BNB",
           "ENA",
           "ONDO",
-          "SOL",
           "TAO",
           "UNI"
         ]
@@ -30,6 +29,7 @@
       ],
       "short": [
         "HYPE",
+        "SOL",
         "ZEC"
       ]
     },
