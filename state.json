@@ -4,8 +4,7 @@
     "เหรียญหลัก 1h": {
       "near": {
         "long": [
-          "HYPE",
-          "WLFI"
+          "HYPE"
         ],
         "short": []
       },
@@ -26,6 +25,7 @@
         "UNI",
         "VIRTUAL",
         "WLD",
+        "WLFI",
         "XRP"
       ],
       "short": [
