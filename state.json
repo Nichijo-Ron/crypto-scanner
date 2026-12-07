@@ -3,9 +3,11 @@
   "scans": {
     "เหรียญหลัก 1h": {
       "near": {
-        "long": [],
-        "short": [
+        "long": [
           "WLFI"
+        ],
+        "short": [
+          "ZEC"
         ]
       },
       "long": [
@@ -28,14 +30,14 @@
         "WLD",
         "XRP"
       ],
-      "short": [
-        "ZEC"
-      ]
+      "short": []
     },
     "RSI OB/OS": {
       "ob": {
         "1h": [
-          "TRX"
+          "ETH",
+          "TRX",
+          "XRP"
         ],
         "4h": [],
         "1d": []
