@@ -5,8 +5,8 @@
       "near": {
         "long": [
           "LINK",
-          "SUI",
-          "VIRTUAL"
+          "VIRTUAL",
+          "WLFI"
         ],
         "short": [
           "AVAX",
@@ -23,9 +23,9 @@
         "BTC",
         "DOGE",
         "ETH",
+        "SUI",
         "TRX",
         "WLD",
-        "WLFI",
         "XRP"
       ],
       "short": [
@@ -40,9 +40,7 @@
         "1d": []
       },
       "os": {
-        "1h": [
-          "ZEC"
-        ],
+        "1h": [],
         "4h": [
           "WLFI"
         ],
