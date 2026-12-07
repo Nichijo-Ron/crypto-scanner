@@ -3,9 +3,7 @@
   "scans": {
     "เหรียญหลัก 1h": {
       "near": {
-        "long": [
-          "LINK"
-        ],
+        "long": [],
         "short": [
           "WLFI"
         ]
@@ -19,6 +17,7 @@
         "ENA",
         "ETH",
         "HYPE",
+        "LINK",
         "ONDO",
         "SOL",
         "SUI",
