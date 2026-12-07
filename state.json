@@ -4,10 +4,9 @@
     "เหรียญหลัก 1h": {
       "near": {
         "long": [
-          "LINK",
-          "SUI",
+          "ETH",
           "VIRTUAL",
-          "WLD"
+          "WLFI"
         ],
         "short": [
           "AVAX",
@@ -23,9 +22,7 @@
         "ADA",
         "BTC",
         "DOGE",
-        "ETH",
         "TRX",
-        "WLFI",
         "XRP"
       ],
       "short": [
