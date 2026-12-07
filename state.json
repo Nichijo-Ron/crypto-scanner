@@ -4,11 +4,10 @@
     "เหรียญหลัก 1h": {
       "near": {
         "long": [
-          "WLFI"
-        ],
-        "short": [
+          "WLFI",
           "ZEC"
-        ]
+        ],
+        "short": []
       },
       "long": [
         "ADA",
