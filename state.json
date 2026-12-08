@@ -5,15 +5,13 @@
       "near": {
         "long": [
           "AVAX",
-          "WLD",
-          "WLFI"
+          "WLD"
         ],
         "short": [
           "BNB",
           "DOGE",
           "ETH",
-          "TAO",
-          "VIRTUAL"
+          "TAO"
         ]
       },
       "long": [
@@ -21,6 +19,8 @@
         "BTC",
         "SUI",
         "TRX",
+        "VIRTUAL",
+        "WLFI",
         "XRP"
       ],
       "short": [
