@@ -5,19 +5,19 @@
       "near": {
         "long": [
           "ADA",
-          "BTC",
-          "SUI"
+          "BTC"
         ],
         "short": [
           "DOGE",
           "ETH",
           "VIRTUAL",
-          "WLD",
-          "WLFI"
+          "WLD"
         ]
       },
       "long": [
+        "SUI",
         "TRX",
+        "WLFI",
         "XRP"
       ],
       "short": [
