@@ -10,8 +10,8 @@
           "SUI"
         ],
         "short": [
+          "DOGE",
           "HYPE",
-          "VIRTUAL",
           "WLD",
           "WLFI"
         ]
@@ -23,12 +23,13 @@
       ],
       "short": [
         "BNB",
-        "DOGE",
         "ETH",
         "LINK",
         "ONDO",
+        "SOL",
         "TAO",
         "UNI",
+        "VIRTUAL",
         "ZEC"
       ]
     },
@@ -37,7 +38,9 @@
         "1h": [
           "ENA"
         ],
-        "4h": [],
+        "4h": [
+          "ENA"
+        ],
         "1d": []
       },
       "os": {
