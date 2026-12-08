@@ -5,14 +5,13 @@
       "near": {
         "long": [
           "DOGE",
-          "ETH",
-          "LINK",
-          "TAO",
-          "UNI",
-          "WLD"
+          "UNI"
         ],
         "short": [
-          "HYPE",
+          "ENA",
+          "ETH",
+          "TAO",
+          "WLD",
           "WLFI"
         ]
       },
@@ -27,7 +26,8 @@
       ],
       "short": [
         "BNB",
-        "ENA",
+        "HYPE",
+        "LINK",
         "ONDO",
         "SOL",
         "ZEC"
@@ -35,9 +35,7 @@
     },
     "RSI OB/OS": {
       "ob": {
-        "1h": [
-          "TRX"
-        ],
+        "1h": [],
         "4h": [],
         "1d": []
       },
