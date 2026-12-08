@@ -7,19 +7,19 @@
           "ADA",
           "AVAX",
           "BTC",
-          "SUI"
+          "WLD",
+          "WLFI",
+          "XRP"
         ],
         "short": [
           "DOGE",
-          "HYPE",
-          "WLD",
-          "WLFI"
+          "HYPE"
         ]
       },
       "long": [
         "ENA",
-        "TRX",
-        "XRP"
+        "SUI",
+        "TRX"
       ],
       "short": [
         "BNB",
