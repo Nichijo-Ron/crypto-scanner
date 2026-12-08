@@ -4,12 +4,12 @@
     "เหรียญหลัก 1h": {
       "near": {
         "long": [
-          "DOGE",
           "TAO",
+          "UNI",
           "WLD"
         ],
         "short": [
-          "ENA",
+          "DOGE",
           "ETH",
           "WLFI"
         ]
@@ -25,11 +25,11 @@
       ],
       "short": [
         "BNB",
+        "ENA",
         "HYPE",
         "LINK",
         "ONDO",
         "SOL",
-        "UNI",
         "ZEC"
       ]
     },
