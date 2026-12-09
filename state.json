@@ -4,8 +4,7 @@
     "เหรียญหลัก 1h": {
       "near": {
         "long": [
-          "ENA",
-          "TAO"
+          "ENA"
         ],
         "short": []
       },
@@ -21,6 +20,7 @@
         "ONDO",
         "SOL",
         "SUI",
+        "TAO",
         "TRX",
         "UNI",
         "VIRTUAL",
@@ -34,14 +34,12 @@
     "RSI OB/OS": {
       "ob": {
         "1h": [
-          "AVAX",
           "BNB",
           "BTC",
-          "DOGE",
           "ETH",
           "HYPE",
           "SOL",
-          "XRP"
+          "TRX"
         ],
         "4h": [],
         "1d": []
