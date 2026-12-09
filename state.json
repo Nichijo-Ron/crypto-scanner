@@ -7,25 +7,26 @@
           "ADA",
           "AVAX",
           "BNB",
-          "ETH",
+          "DOGE",
           "LINK",
+          "ONDO",
           "SUI",
-          "UNI",
-          "VIRTUAL",
           "WLD",
           "XRP"
         ],
         "short": [
-          "DOGE",
           "ENA",
           "TAO"
         ]
       },
       "long": [
         "BTC",
+        "ETH",
         "HYPE",
         "SOL",
         "TRX",
+        "UNI",
+        "VIRTUAL",
         "WLFI"
       ],
       "short": [
