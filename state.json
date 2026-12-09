@@ -6,7 +6,9 @@
         "long": [
           "ENA"
         ],
-        "short": []
+        "short": [
+          "TAO"
+        ]
       },
       "long": [
         "ADA",
@@ -20,7 +22,6 @@
         "ONDO",
         "SOL",
         "SUI",
-        "TAO",
         "TRX",
         "UNI",
         "VIRTUAL",
