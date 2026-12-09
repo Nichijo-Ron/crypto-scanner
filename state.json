@@ -4,17 +4,17 @@
     "เหรียญหลัก 1h": {
       "near": {
         "long": [
-          "WLFI"
+          "BTC"
         ],
         "short": [
-          "BTC",
           "SUI",
           "XRP"
         ]
       },
       "long": [
         "ENA",
-        "TRX"
+        "TRX",
+        "WLFI"
       ],
       "short": [
         "ADA",
@@ -36,16 +36,11 @@
     "RSI OB/OS": {
       "ob": {
         "1h": [],
-        "4h": [
-          "ENA"
-        ],
+        "4h": [],
         "1d": []
       },
       "os": {
-        "1h": [
-          "LINK",
-          "TAO"
-        ],
+        "1h": [],
         "4h": [],
         "1d": [
           "BNB",
