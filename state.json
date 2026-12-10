@@ -3,14 +3,10 @@
   "scans": {
     "เหรียญหลัก 1h": {
       "near": {
-        "long": [
-          "TRX"
-        ],
+        "long": [],
         "short": [
           "ETH",
-          "UNI",
-          "VIRTUAL",
-          "WLD",
+          "TRX",
           "ZEC"
         ]
       },
@@ -28,6 +24,9 @@
         "SOL",
         "SUI",
         "TAO",
+        "UNI",
+        "VIRTUAL",
+        "WLD",
         "WLFI",
         "XRP"
       ]
