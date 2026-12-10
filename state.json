@@ -5,15 +5,15 @@
       "near": {
         "long": [
           "ADA",
-          "SUI",
-          "WLD"
+          "SUI"
         ],
         "short": [
           "ETH",
           "LINK",
           "ONDO",
           "TAO",
-          "UNI"
+          "UNI",
+          "WLD"
         ]
       },
       "long": [
