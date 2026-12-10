@@ -43,14 +43,9 @@
         "4h": [],
         "1d": [
           "BNB",
-          "BTC",
-          "ETH",
-          "LINK",
           "ONDO",
-          "TAO",
           "VIRTUAL",
-          "WLFI",
-          "XRP"
+          "WLFI"
         ]
       }
     }
