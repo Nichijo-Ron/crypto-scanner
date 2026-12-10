@@ -5,12 +5,13 @@
       "near": {
         "long": [
           "AVAX",
+          "BNB",
+          "BTC",
+          "DOGE",
           "ONDO",
-          "SOL",
-          "UNI"
+          "WLFI"
         ],
         "short": [
-          "BTC",
           "ENA"
         ]
       },
@@ -19,19 +20,17 @@
         "ETH",
         "HYPE",
         "LINK",
+        "SOL",
         "SUI",
         "TAO",
         "TRX",
+        "UNI",
         "VIRTUAL",
         "WLD",
-        "WLFI",
         "XRP",
         "ZEC"
       ],
-      "short": [
-        "BNB",
-        "DOGE"
-      ]
+      "short": []
     },
     "RSI OB/OS": {
       "ob": {
