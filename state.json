@@ -4,7 +4,9 @@
     "เหรียญหลัก 1h": {
       "near": {
         "long": [],
-        "short": []
+        "short": [
+          "UNI"
+        ]
       },
       "long": [],
       "short": [
@@ -22,7 +24,6 @@
         "SUI",
         "TAO",
         "TRX",
-        "UNI",
         "VIRTUAL",
         "WLD",
         "WLFI",
