@@ -39,11 +39,11 @@
       "os": {
         "1h": [
           "HYPE",
-          "ONDO",
-          "TRX",
           "WLFI"
         ],
-        "4h": [],
+        "4h": [
+          "WLFI"
+        ],
         "1d": [
           "BNB",
           "LINK",
