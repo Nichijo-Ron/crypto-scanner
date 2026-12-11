@@ -5,7 +5,8 @@
       "near": {
         "long": [],
         "short": [
-          "UNI"
+          "UNI",
+          "WLFI"
         ]
       },
       "long": [],
@@ -26,7 +27,6 @@
         "TRX",
         "VIRTUAL",
         "WLD",
-        "WLFI",
         "XRP",
         "ZEC"
       ]
@@ -39,9 +39,7 @@
       },
       "os": {
         "1h": [],
-        "4h": [
-          "WLFI"
-        ],
+        "4h": [],
         "1d": [
           "BNB",
           "LINK",
