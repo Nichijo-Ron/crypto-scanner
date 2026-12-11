@@ -6,6 +6,7 @@
         "long": [],
         "short": [
           "UNI",
+          "VIRTUAL",
           "WLFI"
         ]
       },
@@ -25,7 +26,6 @@
         "SUI",
         "TAO",
         "TRX",
-        "VIRTUAL",
         "WLD",
         "XRP",
         "ZEC"
