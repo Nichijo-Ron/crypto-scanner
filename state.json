@@ -4,11 +4,12 @@
     "เหรียญหลัก 1h": {
       "near": {
         "long": [
+          "LINK",
           "TAO"
         ],
         "short": [
+          "AVAX",
           "BNB",
-          "LINK",
           "ONDO",
           "SUI",
           "UNI",
