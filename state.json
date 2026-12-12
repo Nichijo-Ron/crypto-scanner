@@ -5,6 +5,7 @@
       "near": {
         "long": [
           "BTC",
+          "DOGE",
           "LINK",
           "TAO",
           "UNI",
@@ -14,6 +15,7 @@
           "ETH",
           "HYPE",
           "ONDO",
+          "SUI",
           "WLFI"
         ]
       },
@@ -25,7 +27,6 @@
       "short": [
         "ADA",
         "SOL",
-        "SUI",
         "TRX",
         "WLD",
         "XRP",
