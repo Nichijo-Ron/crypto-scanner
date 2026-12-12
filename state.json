@@ -7,12 +7,13 @@
           "ETH",
           "HYPE",
           "TRX",
-          "WLD",
           "ZEC"
         ],
         "short": [
           "ONDO",
+          "SOL",
           "VIRTUAL",
+          "WLD",
           "WLFI"
         ]
       },
