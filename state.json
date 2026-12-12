@@ -6,15 +6,13 @@
         "long": [
           "ENA",
           "HYPE",
-          "LINK",
-          "XRP",
+          "WLD",
           "ZEC"
         ],
         "short": [
           "ADA",
           "ONDO",
           "VIRTUAL",
-          "WLD",
           "WLFI"
         ]
       },
@@ -24,10 +22,12 @@
         "BTC",
         "DOGE",
         "ETH",
+        "LINK",
         "SUI",
         "TAO",
         "TRX",
-        "UNI"
+        "UNI",
+        "XRP"
       ],
       "short": []
     },
