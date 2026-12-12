@@ -5,38 +5,36 @@
       "near": {
         "long": [
           "BTC",
-          "DOGE",
-          "ENA",
           "LINK",
           "SUI",
-          "TAO",
-          "UNI",
-          "VIRTUAL"
+          "VIRTUAL",
+          "WLD",
+          "WLFI",
+          "ZEC"
         ],
         "short": [
-          "ADA",
           "ETH",
           "HYPE",
           "ONDO",
-          "WLD",
-          "WLFI"
+          "XRP"
         ]
       },
       "long": [
         "AVAX",
-        "BNB"
+        "BNB",
+        "DOGE",
+        "ENA",
+        "TAO",
+        "UNI"
       ],
       "short": [
-        "SOL",
-        "TRX",
-        "XRP",
-        "ZEC"
+        "TRX"
       ]
     },
     "RSI OB/OS": {
       "ob": {
         "1h": [
-          "ENA"
+          "AVAX"
         ],
         "4h": [],
         "1d": []
