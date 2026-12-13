@@ -6,13 +6,13 @@
         "long": [
           "BTC",
           "DOGE",
-          "SOL",
           "SUI",
-          "VIRTUAL",
           "ZEC"
         ],
         "short": [
-          "ONDO"
+          "ONDO",
+          "VIRTUAL",
+          "WLFI"
         ]
       },
       "long": [
@@ -22,11 +22,11 @@
         "ETH",
         "HYPE",
         "LINK",
+        "SOL",
         "TAO",
         "TRX",
         "UNI",
         "WLD",
-        "WLFI",
         "XRP"
       ],
       "short": [
@@ -38,7 +38,9 @@
         "1h": [
           "TRX"
         ],
-        "4h": [],
+        "4h": [
+          "TRX"
+        ],
         "1d": []
       },
       "os": {
