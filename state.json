@@ -7,11 +7,12 @@
           "BTC",
           "DOGE",
           "SOL",
-          "SUI"
+          "SUI",
+          "VIRTUAL",
+          "ZEC"
         ],
         "short": [
-          "ONDO",
-          "WLFI"
+          "ONDO"
         ]
       },
       "long": [
@@ -24,13 +25,12 @@
         "TAO",
         "TRX",
         "UNI",
-        "VIRTUAL",
         "WLD",
+        "WLFI",
         "XRP"
       ],
       "short": [
-        "ADA",
-        "ZEC"
+        "ADA"
       ]
     },
     "RSI OB/OS": {
