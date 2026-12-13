@@ -6,11 +6,12 @@
         "long": [
           "BTC",
           "DOGE",
-          "ZEC"
+          "SUI"
         ],
         "short": [
           "BNB",
-          "WLFI"
+          "WLFI",
+          "ZEC"
         ]
       },
       "long": [
@@ -20,7 +21,6 @@
         "HYPE",
         "LINK",
         "SOL",
-        "SUI",
         "TAO",
         "TRX",
         "UNI",
@@ -35,7 +35,9 @@
     },
     "RSI OB/OS": {
       "ob": {
-        "1h": [],
+        "1h": [
+          "TRX"
+        ],
         "4h": [
           "TRX"
         ],
