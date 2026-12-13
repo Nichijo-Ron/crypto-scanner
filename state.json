@@ -5,9 +5,11 @@
       "near": {
         "long": [
           "AVAX",
-          "ENA"
+          "LINK",
+          "SUI"
         ],
         "short": [
+          "ENA",
           "ONDO",
           "SOL"
         ]
@@ -18,8 +20,6 @@
         "DOGE",
         "ETH",
         "HYPE",
-        "LINK",
-        "SUI",
         "TAO",
         "TRX",
         "UNI",
@@ -43,7 +43,9 @@
       },
       "os": {
         "1h": [],
-        "4h": [],
+        "4h": [
+          "WLFI"
+        ],
         "1d": [
           "LINK",
           "ONDO",
