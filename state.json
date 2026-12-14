@@ -6,13 +6,14 @@
         "long": [
           "ADA",
           "DOGE",
+          "ONDO",
+          "SOL",
+          "TAO",
           "VIRTUAL",
-          "WLFI",
-          "XRP"
+          "WLFI"
         ],
         "short": [
-          "ETH",
-          "TAO"
+          "ETH"
         ]
       },
       "long": [
@@ -21,13 +22,13 @@
         "LINK",
         "TRX",
         "UNI",
-        "WLD"
+        "WLD",
+        "XRP"
       ],
       "short": [
         "AVAX",
         "BNB",
         "BTC",
-        "SOL",
         "SUI",
         "ZEC"
       ]
