@@ -4,8 +4,7 @@
     "เหรียญหลัก 1h": {
       "near": {
         "long": [
-          "ENA",
-          "UNI"
+          "ENA"
         ],
         "short": [
           "TAO"
@@ -44,8 +43,6 @@
       "os": {
         "1h": [
           "ADA",
-          "DOGE",
-          "XRP",
           "ZEC"
         ],
         "4h": [],
