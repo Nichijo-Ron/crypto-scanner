@@ -3,10 +3,7 @@
   "scans": {
     "เหรียญหลัก 1h": {
       "near": {
-        "long": [
-          "VIRTUAL",
-          "WLD"
-        ],
+        "long": [],
         "short": [
           "LINK"
         ]
@@ -17,6 +14,8 @@
         "TAO",
         "TRX",
         "UNI",
+        "VIRTUAL",
+        "WLD",
         "WLFI"
       ],
       "short": [
@@ -35,7 +34,9 @@
     },
     "RSI OB/OS": {
       "ob": {
-        "1h": [],
+        "1h": [
+          "TAO"
+        ],
         "4h": [
           "TRX"
         ],
