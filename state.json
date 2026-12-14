@@ -4,7 +4,8 @@
     "เหรียญหลัก 1h": {
       "near": {
         "long": [
-          "VIRTUAL"
+          "VIRTUAL",
+          "WLD"
         ],
         "short": [
           "LINK"
@@ -16,7 +17,6 @@
         "TAO",
         "TRX",
         "UNI",
-        "WLD",
         "WLFI"
       ],
       "short": [
@@ -35,10 +35,7 @@
     },
     "RSI OB/OS": {
       "ob": {
-        "1h": [
-          "TRX",
-          "WLFI"
-        ],
+        "1h": [],
         "4h": [
           "TRX"
         ],
