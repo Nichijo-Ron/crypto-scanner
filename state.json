@@ -6,19 +6,18 @@
         "long": [
           "ADA",
           "DOGE",
-          "ETH",
-          "HYPE",
-          "TAO",
           "VIRTUAL",
+          "WLFI",
           "XRP"
         ],
         "short": [
-          "SOL",
-          "WLFI"
+          "ETH",
+          "TAO"
         ]
       },
       "long": [
         "ENA",
+        "HYPE",
         "LINK",
         "TRX",
         "UNI",
@@ -28,6 +27,7 @@
         "AVAX",
         "BNB",
         "BTC",
+        "SOL",
         "SUI",
         "ZEC"
       ]
@@ -35,9 +35,12 @@
     "RSI OB/OS": {
       "ob": {
         "1h": [
-          "ENA"
+          "ENA",
+          "TRX"
         ],
-        "4h": [],
+        "4h": [
+          "TRX"
+        ],
         "1d": []
       },
       "os": {
