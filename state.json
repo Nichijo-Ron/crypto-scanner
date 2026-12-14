@@ -3,9 +3,7 @@
   "scans": {
     "เหรียญหลัก 1h": {
       "near": {
-        "long": [
-          "ENA"
-        ],
+        "long": [],
         "short": [
           "TAO"
         ]
@@ -26,6 +24,7 @@
         "ONDO",
         "SOL",
         "SUI",
+        "UNI",
         "VIRTUAL",
         "WLD",
         "XRP",
