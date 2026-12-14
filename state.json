@@ -35,7 +35,8 @@
     "RSI OB/OS": {
       "ob": {
         "1h": [
-          "TAO"
+          "TAO",
+          "TRX"
         ],
         "4h": [
           "TRX"
