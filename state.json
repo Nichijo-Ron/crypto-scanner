@@ -9,10 +9,12 @@
           "ETH",
           "ONDO",
           "SOL",
-          "TAO",
-          "VIRTUAL"
+          "TAO"
         ],
-        "short": []
+        "short": [
+          "AVAX",
+          "SUI"
+        ]
       },
       "long": [
         "ENA",
@@ -20,15 +22,14 @@
         "LINK",
         "TRX",
         "UNI",
+        "VIRTUAL",
         "WLD",
         "WLFI",
         "XRP"
       ],
       "short": [
-        "AVAX",
         "BNB",
         "BTC",
-        "SUI",
         "ZEC"
       ]
     },
