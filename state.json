@@ -5,18 +5,18 @@
       "near": {
         "long": [
           "ADA",
+          "BNB",
+          "ENA",
           "LINK",
           "UNI"
         ],
         "short": [
-          "AVAX",
-          "BNB",
           "BTC",
-          "ENA",
           "ETH",
           "ONDO",
           "TAO",
           "VIRTUAL",
+          "WLD",
           "XRP"
         ]
       },
@@ -28,7 +28,6 @@
         "DOGE",
         "SOL",
         "SUI",
-        "WLD",
         "WLFI",
         "ZEC"
       ]
@@ -41,10 +40,7 @@
       },
       "os": {
         "1h": [],
-        "4h": [
-          "SUI",
-          "ZEC"
-        ],
+        "4h": [],
         "1d": [
           "ADA",
           "BNB",
