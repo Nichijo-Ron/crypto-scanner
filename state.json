@@ -7,19 +7,16 @@
           "ADA",
           "TAO",
           "TRX",
-          "UNI",
-          "VIRTUAL"
+          "UNI"
         ],
         "short": [
-          "AVAX",
           "BNB",
           "BTC",
           "DOGE",
           "ETH",
           "LINK",
           "ONDO",
-          "SUI",
-          "WLD",
+          "VIRTUAL",
           "XRP"
         ]
       },
@@ -28,7 +25,10 @@
         "HYPE"
       ],
       "short": [
+        "AVAX",
         "SOL",
+        "SUI",
+        "WLD",
         "WLFI",
         "ZEC"
       ]
