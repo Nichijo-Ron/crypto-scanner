@@ -10,9 +10,7 @@
           "UNI"
         ],
         "short": [
-          "AVAX",
           "BTC",
-          "ENA",
           "ETH",
           "ONDO",
           "TAO",
@@ -25,7 +23,9 @@
         "TRX"
       ],
       "short": [
+        "AVAX",
         "DOGE",
+        "ENA",
         "SOL",
         "SUI",
         "WLD",
