@@ -4,13 +4,13 @@
     "เหรียญหลัก 1h": {
       "near": {
         "long": [
-          "ENA",
           "TRX"
         ],
         "short": [
           "ADA",
           "BNB",
           "BTC",
+          "ENA",
           "LINK",
           "ONDO",
           "TAO",
@@ -44,6 +44,7 @@
           "ZEC"
         ],
         "4h": [
+          "SUI",
           "ZEC"
         ],
         "1d": [
