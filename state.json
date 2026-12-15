@@ -41,26 +41,31 @@
       "os": {
         "1h": [
           "ADA",
-          "AVAX",
-          "BNB",
-          "BTC",
           "DOGE",
           "ETH",
+          "ONDO",
+          "SUI",
+          "XRP",
+          "ZEC"
+        ],
+        "4h": [
+          "ADA",
+          "ONDO",
+          "XRP",
+          "ZEC"
+        ],
+        "1d": [
+          "ADA",
+          "BNB",
+          "BTC",
           "LINK",
           "ONDO",
           "SOL",
           "SUI",
-          "UNI",
+          "TAO",
           "VIRTUAL",
-          "WLD",
-          "XRP",
-          "ZEC"
-        ],
-        "4h": [],
-        "1d": [
-          "ONDO",
-          "VIRTUAL",
-          "WLFI"
+          "WLFI",
+          "XRP"
         ]
       }
     }
