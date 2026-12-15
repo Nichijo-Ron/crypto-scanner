@@ -3,7 +3,9 @@
   "scans": {
     "เหรียญหลัก 1h": {
       "near": {
-        "long": [],
+        "long": [
+          "ENA"
+        ],
         "short": [
           "TRX"
         ]
@@ -15,7 +17,6 @@
         "BNB",
         "BTC",
         "DOGE",
-        "ENA",
         "ETH",
         "HYPE",
         "LINK",
@@ -39,11 +40,8 @@
       },
       "os": {
         "1h": [
-          "BNB",
           "DOGE",
-          "ETH",
           "SUI",
-          "XRP",
           "ZEC"
         ],
         "4h": [
