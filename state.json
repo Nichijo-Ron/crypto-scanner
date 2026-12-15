@@ -39,14 +39,10 @@
       },
       "os": {
         "1h": [
-          "ADA",
           "BNB",
-          "BTC",
           "DOGE",
           "ETH",
-          "ONDO",
           "SUI",
-          "WLD",
           "XRP",
           "ZEC"
         ],
