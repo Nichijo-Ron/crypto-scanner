@@ -7,10 +7,12 @@
         "short": [
           "ADA",
           "BNB",
+          "ENA",
           "ETH",
           "LINK",
           "UNI",
-          "VIRTUAL"
+          "VIRTUAL",
+          "WLFI"
         ]
       },
       "long": [
@@ -22,12 +24,10 @@
       "short": [
         "BTC",
         "DOGE",
-        "ENA",
         "ONDO",
         "SOL",
         "SUI",
         "WLD",
-        "WLFI",
         "XRP",
         "ZEC"
       ]
@@ -41,9 +41,7 @@
         "1d": []
       },
       "os": {
-        "1h": [
-          "SUI"
-        ],
+        "1h": [],
         "4h": [
           "SUI"
         ],
