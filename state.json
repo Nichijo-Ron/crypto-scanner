@@ -4,31 +4,30 @@
     "เหรียญหลัก 1h": {
       "near": {
         "long": [
-          "HYPE"
+          "TAO",
+          "TRX"
         ],
         "short": [
-          "ADA",
           "AVAX",
-          "ENA",
-          "VIRTUAL",
-          "WLFI"
+          "HYPE"
         ]
       },
-      "long": [
-        "TAO",
-        "TRX"
-      ],
+      "long": [],
       "short": [
+        "ADA",
         "BNB",
         "BTC",
         "DOGE",
+        "ENA",
         "ETH",
         "LINK",
         "ONDO",
         "SOL",
         "SUI",
         "UNI",
+        "VIRTUAL",
         "WLD",
+        "WLFI",
         "XRP",
         "ZEC"
       ]
@@ -36,18 +35,25 @@
     "RSI OB/OS": {
       "ob": {
         "1h": [],
-        "4h": [
-          "TRX"
-        ],
+        "4h": [],
         "1d": []
       },
       "os": {
         "1h": [
+          "BNB",
+          "BTC",
+          "DOGE",
           "ETH",
-          "SUI"
+          "SOL",
+          "SUI",
+          "XRP"
         ],
         "4h": [
-          "SUI"
+          "BTC",
+          "DOGE",
+          "SUI",
+          "XRP",
+          "ZEC"
         ],
         "1d": [
           "BNB",
