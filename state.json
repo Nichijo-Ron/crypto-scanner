@@ -3,7 +3,9 @@
   "scans": {
     "เหรียญหลัก 1h": {
       "near": {
-        "long": [],
+        "long": [
+          "HYPE"
+        ],
         "short": [
           "ADA",
           "BNB",
@@ -18,7 +20,6 @@
         ]
       },
       "long": [
-        "HYPE",
         "TRX"
       ],
       "short": [
