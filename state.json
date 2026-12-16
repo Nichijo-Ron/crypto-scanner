@@ -4,9 +4,7 @@
     "เหรียญหลัก 1h": {
       "near": {
         "long": [
-          "ADA",
           "LINK",
-          "TAO",
           "UNI",
           "VIRTUAL"
         ],
@@ -20,7 +18,9 @@
         ]
       },
       "long": [
+        "ADA",
         "HYPE",
+        "TAO",
         "TRX"
       ],
       "short": [
@@ -41,9 +41,7 @@
       },
       "os": {
         "1h": [],
-        "4h": [
-          "ZEC"
-        ],
+        "4h": [],
         "1d": [
           "BNB",
           "BTC",
