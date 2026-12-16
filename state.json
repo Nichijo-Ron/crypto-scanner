@@ -4,19 +4,17 @@
     "เหรียญหลัก 1h": {
       "near": {
         "long": [
-          "AVAX",
           "ENA",
-          "TRX"
-        ],
-        "short": [
+          "TRX",
           "VIRTUAL",
-          "ZEC"
-        ]
+          "WLD"
+        ],
+        "short": []
       },
       "long": [
+        "AVAX",
         "HYPE",
-        "TAO",
-        "WLD"
+        "TAO"
       ],
       "short": [
         "ADA",
