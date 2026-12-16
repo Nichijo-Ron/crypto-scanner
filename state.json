@@ -9,13 +9,10 @@
         "short": [
           "ADA",
           "BNB",
-          "BTC",
           "ETH",
           "LINK",
-          "ONDO",
           "UNI",
-          "VIRTUAL",
-          "XRP"
+          "VIRTUAL"
         ]
       },
       "long": [
@@ -24,12 +21,15 @@
         "TRX"
       ],
       "short": [
+        "BTC",
         "DOGE",
         "ENA",
+        "ONDO",
         "SOL",
         "SUI",
         "WLD",
         "WLFI",
+        "XRP",
         "ZEC"
       ]
     },
