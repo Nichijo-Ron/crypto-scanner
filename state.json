@@ -34,6 +34,7 @@
     "RSI OB/OS": {
       "ob": {
         "1h": [
+          "ADA",
           "AVAX",
           "DOGE",
           "ENA",
@@ -41,8 +42,8 @@
           "LINK",
           "ONDO",
           "SUI",
+          "UNI",
           "VIRTUAL",
-          "WLD",
           "WLFI"
         ],
         "4h": [
