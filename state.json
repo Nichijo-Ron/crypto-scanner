@@ -41,13 +41,13 @@
           "ETH",
           "LINK",
           "SUI",
+          "TAO",
           "UNI",
           "VIRTUAL",
           "XRP"
         ],
         "4h": [
-          "ENA",
-          "WLD"
+          "ENA"
         ],
         "1d": []
       },
