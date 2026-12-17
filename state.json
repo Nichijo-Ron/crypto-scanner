@@ -16,7 +16,6 @@
         "DOGE",
         "ENA",
         "ETH",
-        "HYPE",
         "LINK",
         "ONDO",
         "SOL",
@@ -34,17 +33,12 @@
     "RSI OB/OS": {
       "ob": {
         "1h": [
-          "ADA",
           "AVAX",
-          "BNB",
-          "DOGE",
           "ENA",
           "ETH",
           "LINK",
           "SUI",
-          "UNI",
-          "VIRTUAL",
-          "XRP"
+          "VIRTUAL"
         ],
         "4h": [
           "ENA"
