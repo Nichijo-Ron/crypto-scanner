@@ -36,15 +36,20 @@
         "1h": [
           "ADA",
           "AVAX",
+          "BNB",
           "DOGE",
           "ENA",
           "ETH",
           "LINK",
           "ONDO",
+          "SOL",
           "SUI",
+          "TAO",
           "UNI",
           "VIRTUAL",
-          "WLFI"
+          "WLD",
+          "WLFI",
+          "XRP"
         ],
         "4h": [
           "ENA",
