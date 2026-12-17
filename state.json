@@ -4,11 +4,7 @@
     "เหรียญหลัก 1h": {
       "near": {
         "long": [
-          "SOL",
-          "SUI",
-          "TRX",
-          "WLFI",
-          "XRP"
+          "TRX"
         ],
         "short": []
       },
@@ -23,10 +19,14 @@
         "HYPE",
         "LINK",
         "ONDO",
+        "SOL",
+        "SUI",
         "TAO",
         "UNI",
         "VIRTUAL",
         "WLD",
+        "WLFI",
+        "XRP",
         "ZEC"
       ],
       "short": []
@@ -34,7 +34,7 @@
     "RSI OB/OS": {
       "ob": {
         "1h": [
-          "AVAX",
+          "ENA",
           "LINK"
         ],
         "4h": [],
