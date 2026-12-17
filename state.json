@@ -6,14 +6,14 @@
         "long": [
           "BTC",
           "DOGE",
-          "ETH",
+          "ONDO",
           "SOL",
           "TRX",
-          "WLFI",
           "XRP"
         ],
         "short": [
-          "ONDO"
+          "SUI",
+          "WLFI"
         ]
       },
       "long": [
@@ -21,6 +21,7 @@
         "AVAX",
         "BNB",
         "ENA",
+        "ETH",
         "HYPE",
         "LINK",
         "TAO",
