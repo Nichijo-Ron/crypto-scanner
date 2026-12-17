@@ -4,9 +4,7 @@
     "เหรียญหลัก 1h": {
       "near": {
         "long": [],
-        "short": [
-          "TRX"
-        ]
+        "short": []
       },
       "long": [
         "ADA",
@@ -29,17 +27,23 @@
         "XRP",
         "ZEC"
       ],
-      "short": []
+      "short": [
+        "TRX"
+      ]
     },
     "RSI OB/OS": {
       "ob": {
         "1h": [
           "ADA",
           "AVAX",
+          "ENA",
           "LINK",
           "ONDO",
+          "SOL",
           "SUI",
-          "VIRTUAL"
+          "TAO",
+          "VIRTUAL",
+          "XRP"
         ],
         "4h": [],
         "1d": []
