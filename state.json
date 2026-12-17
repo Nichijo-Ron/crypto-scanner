@@ -3,10 +3,10 @@
   "scans": {
     "เหรียญหลัก 1h": {
       "near": {
-        "long": [
+        "long": [],
+        "short": [
           "TRX"
-        ],
-        "short": []
+        ]
       },
       "long": [
         "ADA",
@@ -34,8 +34,11 @@
     "RSI OB/OS": {
       "ob": {
         "1h": [
+          "AVAX",
           "ENA",
-          "LINK"
+          "LINK",
+          "ONDO",
+          "VIRTUAL"
         ],
         "4h": [],
         "1d": []
