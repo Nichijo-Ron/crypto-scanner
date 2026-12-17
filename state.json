@@ -6,10 +6,11 @@
         "long": [
           "ADA",
           "BNB",
+          "BTC",
           "WLD"
         ],
         "short": [
-          "LINK",
+          "ETH",
           "WLFI"
         ]
       },
@@ -17,6 +18,7 @@
         "AVAX",
         "ENA",
         "HYPE",
+        "LINK",
         "TAO",
         "TRX",
         "UNI",
@@ -24,9 +26,6 @@
         "ZEC"
       ],
       "short": [
-        "BTC",
-        "DOGE",
-        "ETH",
         "ONDO",
         "SOL",
         "SUI",
