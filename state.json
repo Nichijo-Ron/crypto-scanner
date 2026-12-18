@@ -34,10 +34,12 @@
     "RSI OB/OS": {
       "ob": {
         "1h": [
-          "SUI",
+          "UNI",
           "VIRTUAL"
         ],
-        "4h": [],
+        "4h": [
+          "VIRTUAL"
+        ],
         "1d": []
       },
       "os": {
