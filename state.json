@@ -8,12 +8,12 @@
           "ETH",
           "TRX",
           "UNI",
-          "VIRTUAL",
-          "XRP"
+          "VIRTUAL"
         ],
         "short": [
           "BTC",
-          "ONDO"
+          "ONDO",
+          "XRP"
         ]
       },
       "long": [
@@ -29,7 +29,8 @@
       "short": [
         "BNB",
         "HYPE",
-        "SOL"
+        "SOL",
+        "ZEC"
       ]
     },
     "RSI OB/OS": {
