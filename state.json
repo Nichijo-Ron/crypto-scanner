@@ -11,14 +11,13 @@
           "VIRTUAL"
         ],
         "short": [
-          "BTC",
+          "ADA",
+          "AVAX",
           "ONDO",
           "XRP"
         ]
       },
       "long": [
-        "ADA",
-        "AVAX",
         "ENA",
         "LINK",
         "SUI",
@@ -28,6 +27,7 @@
       ],
       "short": [
         "BNB",
+        "BTC",
         "HYPE",
         "SOL",
         "ZEC"
