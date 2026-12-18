@@ -3,9 +3,7 @@
   "scans": {
     "เหรียญหลัก 1h": {
       "near": {
-        "long": [
-          "XRP"
-        ],
+        "long": [],
         "short": []
       },
       "long": [
@@ -27,6 +25,7 @@
         "VIRTUAL",
         "WLD",
         "WLFI",
+        "XRP",
         "ZEC"
       ],
       "short": []
@@ -34,9 +33,14 @@
     "RSI OB/OS": {
       "ob": {
         "1h": [
+          "DOGE",
+          "ENA",
+          "ETH",
           "ONDO",
+          "SUI",
           "UNI",
-          "VIRTUAL"
+          "VIRTUAL",
+          "WLD"
         ],
         "4h": [
           "VIRTUAL"
