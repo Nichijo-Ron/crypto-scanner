@@ -33,14 +33,8 @@
     "RSI OB/OS": {
       "ob": {
         "1h": [
-          "DOGE",
-          "ENA",
-          "ETH",
-          "ONDO",
-          "SUI",
           "UNI",
-          "VIRTUAL",
-          "WLD"
+          "VIRTUAL"
         ],
         "4h": [
           "VIRTUAL"
