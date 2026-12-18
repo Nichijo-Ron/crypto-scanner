@@ -7,15 +7,14 @@
           "DOGE",
           "ETH",
           "UNI",
-          "VIRTUAL",
-          "XRP"
+          "VIRTUAL"
         ],
         "short": [
           "ADA",
           "AVAX",
-          "BNB",
-          "ONDO",
-          "TAO"
+          "HYPE",
+          "TAO",
+          "XRP"
         ]
       },
       "long": [
@@ -27,8 +26,9 @@
         "WLFI"
       ],
       "short": [
+        "BNB",
         "BTC",
-        "HYPE",
+        "ONDO",
         "SOL",
         "ZEC"
       ]
