@@ -4,6 +4,7 @@
     "เหรียญหลัก 1h": {
       "near": {
         "long": [
+          "SUI",
           "ZEC"
         ],
         "short": []
@@ -20,7 +21,6 @@
         "LINK",
         "ONDO",
         "SOL",
-        "SUI",
         "TAO",
         "TRX",
         "UNI",
@@ -34,8 +34,8 @@
     "RSI OB/OS": {
       "ob": {
         "1h": [
-          "TAO",
-          "WLFI"
+          "ENA",
+          "TAO"
         ],
         "4h": [
           "DOGE",
