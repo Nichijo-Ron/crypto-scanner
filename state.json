@@ -33,13 +33,13 @@
     },
     "RSI OB/OS": {
       "ob": {
-        "1h": [],
+        "1h": [
+          "TAO",
+          "WLFI"
+        ],
         "4h": [
-          "ADA",
           "DOGE",
           "ENA",
-          "LINK",
-          "SUI",
           "TAO",
           "UNI",
           "VIRTUAL",
