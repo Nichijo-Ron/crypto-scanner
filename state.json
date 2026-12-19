@@ -33,9 +33,9 @@
     "RSI OB/OS": {
       "ob": {
         "1h": [
+          "ADA",
           "AVAX",
           "BNB",
-          "BTC",
           "DOGE",
           "ETH",
           "ONDO",
@@ -44,7 +44,7 @@
           "TAO",
           "UNI",
           "WLD",
-          "XRP"
+          "WLFI"
         ],
         "4h": [
           "ENA",
