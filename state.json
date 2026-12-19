@@ -33,6 +33,12 @@
     "RSI OB/OS": {
       "ob": {
         "1h": [
+          "AVAX",
+          "DOGE",
+          "ETH",
+          "LINK",
+          "ONDO",
+          "SUI",
           "UNI",
           "VIRTUAL"
         ],
