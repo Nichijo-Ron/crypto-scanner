@@ -33,17 +33,12 @@
     "RSI OB/OS": {
       "ob": {
         "1h": [
-          "ADA",
-          "AVAX",
           "BNB",
           "DOGE",
           "ETH",
-          "ONDO",
-          "SOL",
           "SUI",
           "TAO",
-          "WLD",
-          "WLFI"
+          "UNI"
         ],
         "4h": [
           "ENA",
