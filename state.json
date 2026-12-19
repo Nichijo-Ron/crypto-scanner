@@ -37,15 +37,21 @@
           "DOGE",
           "ETH",
           "ONDO",
+          "SOL",
           "SUI",
+          "TAO",
           "UNI",
           "VIRTUAL",
           "WLD"
         ],
         "4h": [
           "ENA",
+          "LINK",
+          "SUI",
+          "TAO",
           "UNI",
-          "VIRTUAL"
+          "VIRTUAL",
+          "WLD"
         ],
         "1d": []
       },
