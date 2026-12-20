@@ -7,12 +7,12 @@
           "BTC",
           "ENA",
           "ONDO",
-          "XRP"
+          "XRP",
+          "ZEC"
         ],
         "short": [
           "ADA",
-          "SUI",
-          "ZEC"
+          "SUI"
         ]
       },
       "long": [
