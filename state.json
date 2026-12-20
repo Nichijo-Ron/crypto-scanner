@@ -6,9 +6,7 @@
         "long": [
           "BTC",
           "ENA",
-          "LINK",
           "ONDO",
-          "TRX",
           "XRP"
         ],
         "short": [
@@ -22,8 +20,10 @@
         "DOGE",
         "ETH",
         "HYPE",
+        "LINK",
         "SOL",
         "TAO",
+        "TRX",
         "UNI",
         "VIRTUAL",
         "WLD"
@@ -37,7 +37,6 @@
       "ob": {
         "1h": [],
         "4h": [
-          "ENA",
           "VIRTUAL"
         ],
         "1d": []
