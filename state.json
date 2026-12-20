@@ -33,11 +33,10 @@
     },
     "RSI OB/OS": {
       "ob": {
-        "1h": [
-          "ENA"
-        ],
+        "1h": [],
         "4h": [
           "ENA",
+          "TAO",
           "UNI",
           "VIRTUAL",
           "WLD"
