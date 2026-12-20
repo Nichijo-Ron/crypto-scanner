@@ -4,7 +4,8 @@
     "เหรียญหลัก 1h": {
       "near": {
         "long": [
-          "SUI"
+          "SUI",
+          "WLFI"
         ],
         "short": []
       },
@@ -25,7 +26,6 @@
         "UNI",
         "VIRTUAL",
         "WLD",
-        "WLFI",
         "XRP",
         "ZEC"
       ],
