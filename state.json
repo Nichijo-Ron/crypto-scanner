@@ -4,9 +4,7 @@
     "เหรียญหลัก 1h": {
       "near": {
         "long": [
-          "BNB",
           "BTC",
-          "HYPE",
           "VIRTUAL",
           "WLD",
           "XRP"
@@ -22,22 +20,23 @@
         ]
       },
       "long": [
+        "BNB",
         "DOGE",
         "ETH",
+        "HYPE",
         "LINK",
         "SOL",
         "UNI"
       ],
       "short": [
-        "AVAX"
+        "AVAX",
+        "TRX"
       ]
     },
     "RSI OB/OS": {
       "ob": {
         "1h": [],
-        "4h": [
-          "VIRTUAL"
-        ],
+        "4h": [],
         "1d": []
       },
       "os": {
