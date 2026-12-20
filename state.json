@@ -5,11 +5,14 @@
       "near": {
         "long": [
           "BTC",
-          "DOGE",
           "ENA",
           "ETH"
         ],
-        "short": []
+        "short": [
+          "DOGE",
+          "TAO",
+          "ZEC"
+        ]
       },
       "long": [
         "ADA",
@@ -24,12 +27,10 @@
         "AVAX",
         "ONDO",
         "SUI",
-        "TAO",
         "TRX",
         "VIRTUAL",
         "WLD",
-        "WLFI",
-        "ZEC"
+        "WLFI"
       ]
     },
     "RSI OB/OS": {
