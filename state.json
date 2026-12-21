@@ -3,14 +3,14 @@
   "scans": {
     "เหรียญหลัก 1h": {
       "near": {
-        "long": [
-          "HYPE"
-        ],
+        "long": [],
         "short": [
           "ADA"
         ]
       },
-      "long": [],
+      "long": [
+        "HYPE"
+      ],
       "short": [
         "AVAX",
         "BNB",
@@ -40,11 +40,13 @@
       },
       "os": {
         "1h": [
-          "ONDO",
-          "WLD"
+          "ONDO"
         ],
-        "4h": [],
+        "4h": [
+          "ONDO"
+        ],
         "1d": [
+          "ONDO",
           "WLFI"
         ]
       }
