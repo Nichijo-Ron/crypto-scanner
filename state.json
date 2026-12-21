@@ -3,12 +3,12 @@
   "scans": {
     "เหรียญหลัก 1h": {
       "near": {
-        "long": [],
+        "long": [
+          "HYPE"
+        ],
         "short": []
       },
-      "long": [
-        "HYPE"
-      ],
+      "long": [],
       "short": [
         "ADA",
         "AVAX",
@@ -42,8 +42,9 @@
           "ADA",
           "AVAX",
           "ONDO",
+          "SUI",
+          "VIRTUAL",
           "WLFI",
-          "XRP",
           "ZEC"
         ],
         "4h": [
