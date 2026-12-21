@@ -4,14 +4,13 @@
     "เหรียญหลัก 1h": {
       "near": {
         "long": [],
-        "short": [
-          "ADA"
-        ]
+        "short": []
       },
       "long": [
         "HYPE"
       ],
       "short": [
+        "ADA",
         "AVAX",
         "BNB",
         "BTC",
