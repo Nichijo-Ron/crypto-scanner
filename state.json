@@ -4,11 +4,11 @@
     "เหรียญหลัก 1h": {
       "near": {
         "long": [],
-        "short": [
-          "HYPE"
-        ]
+        "short": []
       },
-      "long": [],
+      "long": [
+        "HYPE"
+      ],
       "short": [
         "ADA",
         "AVAX",
@@ -40,8 +40,10 @@
       "os": {
         "1h": [
           "ADA",
+          "AVAX",
           "ONDO",
-          "WLFI"
+          "WLFI",
+          "XRP"
         ],
         "4h": [
           "ONDO"
