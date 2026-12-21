@@ -5,12 +5,10 @@
       "near": {
         "long": [],
         "short": [
-          "UNI"
+          "HYPE"
         ]
       },
-      "long": [
-        "HYPE"
-      ],
+      "long": [],
       "short": [
         "ADA",
         "AVAX",
@@ -25,6 +23,7 @@
         "SUI",
         "TAO",
         "TRX",
+        "UNI",
         "VIRTUAL",
         "WLD",
         "WLFI",
@@ -40,7 +39,9 @@
       },
       "os": {
         "1h": [
-          "ONDO"
+          "AVAX",
+          "ONDO",
+          "WLFI"
         ],
         "4h": [
           "ONDO"
