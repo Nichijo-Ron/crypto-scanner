@@ -39,7 +39,9 @@
       },
       "os": {
         "1h": [
+          "AVAX",
           "ONDO",
+          "SUI",
           "WLFI",
           "ZEC"
         ],
