@@ -4,13 +4,13 @@
     "เหรียญหลัก 1h": {
       "near": {
         "long": [
-          "BTC",
-          "WLD"
+          "BTC"
         ],
         "short": [
           "BNB",
           "TRX",
-          "VIRTUAL"
+          "VIRTUAL",
+          "WLD"
         ]
       },
       "long": [],
