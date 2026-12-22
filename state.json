@@ -40,10 +40,12 @@
       "os": {
         "1h": [
           "ONDO",
+          "WLFI",
           "ZEC"
         ],
         "4h": [
-          "ONDO"
+          "ONDO",
+          "ZEC"
         ],
         "1d": [
           "ONDO",
