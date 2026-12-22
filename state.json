@@ -7,7 +7,6 @@
           "WLD"
         ],
         "short": [
-          "BNB",
           "BTC"
         ]
       },
@@ -15,6 +14,7 @@
       "short": [
         "ADA",
         "AVAX",
+        "BNB",
         "DOGE",
         "ENA",
         "ETH",
@@ -42,8 +42,11 @@
         "1h": [
           "ADA",
           "AVAX",
+          "LINK",
           "SUI",
           "VIRTUAL",
+          "WLFI",
+          "XRP",
           "ZEC"
         ],
         "4h": [
