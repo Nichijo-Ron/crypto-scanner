@@ -5,7 +5,10 @@
       "near": {
         "long": [],
         "short": [
+          "BNB",
           "BTC",
+          "DOGE",
+          "TRX",
           "VIRTUAL"
         ]
       },
@@ -13,8 +16,6 @@
       "short": [
         "ADA",
         "AVAX",
-        "BNB",
-        "DOGE",
         "ENA",
         "ETH",
         "HYPE",
@@ -23,7 +24,6 @@
         "SOL",
         "SUI",
         "TAO",
-        "TRX",
         "UNI",
         "WLD",
         "WLFI",
@@ -38,9 +38,7 @@
         "1d": []
       },
       "os": {
-        "1h": [
-          "AVAX"
-        ],
+        "1h": [],
         "4h": [
           "ONDO"
         ],
