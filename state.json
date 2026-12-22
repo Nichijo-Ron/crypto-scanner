@@ -42,15 +42,12 @@
         "1h": [
           "ADA",
           "AVAX",
-          "LINK",
-          "SUI",
           "VIRTUAL",
-          "WLFI",
-          "XRP",
           "ZEC"
         ],
         "4h": [
-          "ONDO"
+          "ONDO",
+          "ZEC"
         ],
         "1d": [
           "ONDO",
