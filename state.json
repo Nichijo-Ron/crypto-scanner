@@ -9,15 +9,14 @@
           "BTC",
           "DOGE",
           "ETH",
+          "LINK",
           "SOL",
           "SUI",
           "WLFI",
           "XRP",
           "ZEC"
         ],
-        "short": [
-          "LINK"
-        ]
+        "short": []
       },
       "long": [
         "AVAX",
