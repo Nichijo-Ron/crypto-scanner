@@ -3,24 +3,25 @@
   "scans": {
     "เหรียญหลัก 1h": {
       "near": {
-        "long": [],
+        "long": [
+          "AVAX",
+          "SOL",
+          "SUI"
+        ],
         "short": [
-          "ENA"
+          "ENA",
+          "UNI"
         ]
       },
       "long": [
         "ADA",
-        "AVAX",
         "BNB",
         "BTC",
         "DOGE",
         "ETH",
         "HYPE",
         "LINK",
-        "SOL",
-        "SUI",
         "TRX",
-        "UNI",
         "VIRTUAL",
         "WLD",
         "WLFI",
@@ -35,8 +36,7 @@
     "RSI OB/OS": {
       "ob": {
         "1h": [
-          "TRX",
-          "ZEC"
+          "TRX"
         ],
         "4h": [
           "ZEC"
