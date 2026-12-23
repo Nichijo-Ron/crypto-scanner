@@ -7,8 +7,10 @@
           "BNB",
           "DOGE",
           "HYPE",
-          "LINK",
-          "SOL"
+          "SOL",
+          "VIRTUAL",
+          "WLD",
+          "ZEC"
         ],
         "short": [
           "ENA"
@@ -18,14 +20,15 @@
         "BTC",
         "ETH",
         "TRX",
-        "VIRTUAL",
-        "WLD",
         "WLFI",
-        "XRP",
-        "ZEC"
+        "XRP"
       ],
       "short": [
+        "ADA",
+        "AVAX",
+        "LINK",
         "ONDO",
+        "SUI",
         "TAO",
         "UNI"
       ]
@@ -35,9 +38,7 @@
         "1h": [
           "TRX"
         ],
-        "4h": [
-          "ZEC"
-        ],
+        "4h": [],
         "1d": []
       },
       "os": {
