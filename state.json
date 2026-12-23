@@ -10,12 +10,11 @@
           "HYPE",
           "LINK",
           "SOL",
+          "SUI",
           "ZEC"
         ],
         "short": [
-          "AVAX",
-          "ONDO",
-          "SUI"
+          "ONDO"
         ]
       },
       "long": [
@@ -29,6 +28,7 @@
         "XRP"
       ],
       "short": [
+        "AVAX",
         "TAO",
         "UNI"
       ]
