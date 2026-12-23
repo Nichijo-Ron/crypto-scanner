@@ -14,7 +14,11 @@
         ],
         "short": [
           "DOGE",
-          "ETH"
+          "ETH",
+          "ONDO",
+          "SUI",
+          "TAO",
+          "UNI"
         ]
       },
       "long": [
@@ -26,11 +30,7 @@
       "short": [
         "ADA",
         "AVAX",
-        "LINK",
-        "ONDO",
-        "SUI",
-        "TAO",
-        "UNI"
+        "LINK"
       ]
     },
     "RSI OB/OS": {
