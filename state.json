@@ -6,7 +6,6 @@
         "long": [
           "ADA",
           "BNB",
-          "DOGE",
           "ENA",
           "HYPE",
           "LINK",
@@ -21,6 +20,7 @@
       },
       "long": [
         "BTC",
+        "DOGE",
         "ETH",
         "TRX",
         "VIRTUAL",
