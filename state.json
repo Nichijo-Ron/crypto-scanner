@@ -8,7 +8,6 @@
           "BNB",
           "ENA",
           "HYPE",
-          "LINK",
           "SOL",
           "SUI",
           "ZEC"
@@ -29,6 +28,7 @@
       ],
       "short": [
         "AVAX",
+        "LINK",
         "TAO",
         "UNI"
       ]
