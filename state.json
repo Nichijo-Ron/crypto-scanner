@@ -27,25 +27,20 @@
         "XRP",
         "ZEC"
       ],
-      "short": []
+      "short": [
+        "ONDO"
+      ]
     },
     "RSI OB/OS": {
       "ob": {
         "1h": [
-          "ADA",
-          "BNB",
-          "BTC",
           "DOGE",
-          "ETH",
-          "HYPE",
-          "LINK",
-          "SOL",
-          "SUI",
           "TRX",
-          "XRP",
           "ZEC"
         ],
-        "4h": [],
+        "4h": [
+          "ZEC"
+        ],
         "1d": []
       },
       "os": {
