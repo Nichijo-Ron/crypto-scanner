@@ -8,7 +8,6 @@
           "BNB",
           "BTC",
           "DOGE",
-          "ETH",
           "LINK",
           "SOL",
           "SUI",
@@ -20,6 +19,7 @@
       "long": [
         "AVAX",
         "ENA",
+        "ETH",
         "HYPE",
         "ONDO",
         "TAO",
