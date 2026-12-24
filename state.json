@@ -34,8 +34,10 @@
     "RSI OB/OS": {
       "ob": {
         "1h": [
+          "AVAX",
           "BTC",
-          "TRX"
+          "ENA",
+          "VIRTUAL"
         ],
         "4h": [],
         "1d": []
