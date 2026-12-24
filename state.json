@@ -33,16 +33,14 @@
     "RSI OB/OS": {
       "ob": {
         "1h": [
-          "ADA",
           "AVAX",
           "BNB",
           "BTC",
           "ETH",
-          "LINK",
           "SOL",
-          "SUI",
           "VIRTUAL",
-          "XRP"
+          "XRP",
+          "ZEC"
         ],
         "4h": [
           "VIRTUAL"
