@@ -5,8 +5,7 @@
       "near": {
         "long": [
           "SOL",
-          "WLFI",
-          "ZEC"
+          "WLFI"
         ],
         "short": []
       },
@@ -27,15 +26,20 @@
         "UNI",
         "VIRTUAL",
         "WLD",
-        "XRP"
+        "XRP",
+        "ZEC"
       ],
       "short": []
     },
     "RSI OB/OS": {
       "ob": {
         "1h": [
+          "AVAX",
+          "BNB",
+          "BTC",
+          "ETH",
           "UNI",
-          "XRP"
+          "ZEC"
         ],
         "4h": [],
         "1d": []
