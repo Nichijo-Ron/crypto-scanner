@@ -13,7 +13,6 @@
           "SOL",
           "SUI",
           "WLFI",
-          "XRP",
           "ZEC"
         ],
         "short": []
@@ -27,7 +26,8 @@
         "TRX",
         "UNI",
         "VIRTUAL",
-        "WLD"
+        "WLD",
+        "XRP"
       ],
       "short": []
     },
