@@ -7,13 +7,12 @@
           "ADA",
           "AVAX",
           "BNB",
+          "DOGE",
           "ETH",
           "LINK",
           "SUI"
         ],
-        "short": [
-          "DOGE"
-        ]
+        "short": []
       },
       "long": [
         "BTC",
