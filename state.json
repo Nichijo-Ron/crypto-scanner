@@ -10,7 +10,9 @@
           "DOGE",
           "ETH",
           "LINK",
-          "SUI"
+          "ONDO",
+          "SUI",
+          "TAO"
         ],
         "short": []
       },
@@ -18,9 +20,7 @@
         "BTC",
         "ENA",
         "HYPE",
-        "ONDO",
         "SOL",
-        "TAO",
         "TRX",
         "UNI",
         "VIRTUAL",
@@ -33,9 +33,7 @@
     },
     "RSI OB/OS": {
       "ob": {
-        "1h": [
-          "ZEC"
-        ],
+        "1h": [],
         "4h": [],
         "1d": []
       },
