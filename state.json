@@ -10,9 +10,7 @@
           "DOGE",
           "ETH",
           "LINK",
-          "ONDO",
-          "SUI",
-          "TAO"
+          "SUI"
         ],
         "short": []
       },
@@ -20,7 +18,9 @@
         "BTC",
         "ENA",
         "HYPE",
+        "ONDO",
         "SOL",
+        "TAO",
         "TRX",
         "UNI",
         "VIRTUAL",
