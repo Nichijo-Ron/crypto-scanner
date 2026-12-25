@@ -4,14 +4,13 @@
     "เหรียญหลัก 1h": {
       "near": {
         "long": [
-          "DOGE",
           "HYPE",
           "TAO",
           "VIRTUAL"
         ],
         "short": [
-          "ADA",
           "AVAX",
+          "DOGE",
           "LINK",
           "SUI",
           "WLD"
@@ -27,6 +26,7 @@
         "ZEC"
       ],
       "short": [
+        "ADA",
         "ENA",
         "ONDO",
         "UNI",
