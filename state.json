@@ -7,7 +7,6 @@
           "ZEC"
         ],
         "short": [
-          "ETH",
           "HYPE",
           "WLD",
           "XRP"
@@ -23,6 +22,7 @@
         "BNB",
         "DOGE",
         "ENA",
+        "ETH",
         "LINK",
         "ONDO",
         "SOL",
@@ -39,7 +39,8 @@
       },
       "os": {
         "1h": [
-          "AVAX"
+          "AVAX",
+          "ONDO"
         ],
         "4h": [],
         "1d": [
