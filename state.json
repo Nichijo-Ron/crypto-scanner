@@ -4,24 +4,24 @@
     "เหรียญหลัก 1h": {
       "near": {
         "long": [
-          "BNB",
-          "ETH",
-          "UNI"
+          "HYPE",
+          "UNI",
+          "ZEC"
         ],
         "short": [
-          "BTC",
+          "BNB",
+          "ETH",
+          "TRX",
           "WLD"
         ]
       },
       "long": [
-        "HYPE",
-        "TAO",
-        "TRX",
-        "ZEC"
+        "TAO"
       ],
       "short": [
         "ADA",
         "AVAX",
+        "BTC",
         "DOGE",
         "ENA",
         "LINK",
@@ -35,9 +35,7 @@
     },
     "RSI OB/OS": {
       "ob": {
-        "1h": [
-          "TAO"
-        ],
+        "1h": [],
         "4h": [
           "TAO"
         ],
