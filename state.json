@@ -6,18 +6,18 @@
         "long": [
           "BNB",
           "ETH",
+          "TRX",
+          "UNI",
           "ZEC"
         ],
         "short": [
           "BTC",
-          "UNI",
           "WLD"
         ]
       },
       "long": [
         "HYPE",
-        "TAO",
-        "TRX"
+        "TAO"
       ],
       "short": [
         "ADA",
