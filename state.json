@@ -5,17 +5,17 @@
       "near": {
         "long": [
           "BNB",
-          "WLD"
+          "TRX"
         ],
         "short": [
           "BTC",
           "ETH",
-          "HYPE"
+          "HYPE",
+          "WLD"
         ]
       },
       "long": [
         "TAO",
-        "TRX",
         "ZEC"
       ],
       "short": [
