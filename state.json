@@ -7,9 +7,12 @@
           "ENA",
           "HYPE",
           "LINK",
-          "SUI"
+          "SOL"
         ],
-        "short": []
+        "short": [
+          "AVAX",
+          "SUI"
+        ]
       },
       "long": [
         "BNB",
@@ -26,7 +29,6 @@
         "ONDO",
         "VIRTUAL",
         "WLD",
-        "WLFI",
         "XRP"
       ]
     },
