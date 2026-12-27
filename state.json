@@ -9,8 +9,7 @@
           "ZEC"
         ],
         "short": [
-          "HYPE",
-          "WLFI"
+          "HYPE"
         ]
       },
       "long": [
@@ -30,6 +29,7 @@
         "SUI",
         "VIRTUAL",
         "WLD",
+        "WLFI",
         "XRP"
       ]
     },
