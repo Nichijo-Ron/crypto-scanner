@@ -5,13 +5,11 @@
       "near": {
         "long": [
           "SUI",
-          "TRX"
+          "WLFI"
         ],
         "short": [
           "DOGE",
           "ONDO",
-          "VIRTUAL",
-          "WLD",
           "XRP"
         ]
       },
@@ -29,7 +27,8 @@
       ],
       "short": [
         "ADA",
-        "WLFI"
+        "VIRTUAL",
+        "WLD"
       ]
     },
     "RSI OB/OS": {
