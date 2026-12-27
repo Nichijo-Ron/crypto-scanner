@@ -5,11 +5,11 @@
       "near": {
         "long": [
           "BNB",
+          "ETH",
           "ZEC"
         ],
         "short": [
           "ENA",
-          "ETH",
           "HYPE",
           "TRX",
           "WLD"
@@ -36,9 +36,7 @@
     "RSI OB/OS": {
       "ob": {
         "1h": [],
-        "4h": [
-          "TAO"
-        ],
+        "4h": [],
         "1d": []
       },
       "os": {
