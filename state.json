@@ -8,7 +8,10 @@
           "ETH"
         ],
         "short": [
-          "HYPE"
+          "BTC",
+          "HYPE",
+          "LINK",
+          "SUI"
         ]
       },
       "long": [
@@ -20,13 +23,10 @@
       "short": [
         "ADA",
         "AVAX",
-        "BTC",
         "DOGE",
         "ENA",
-        "LINK",
         "ONDO",
         "SOL",
-        "SUI",
         "VIRTUAL",
         "WLD",
         "WLFI",
