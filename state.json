@@ -5,8 +5,7 @@
       "near": {
         "long": [
           "BNB",
-          "ETH",
-          "ZEC"
+          "ETH"
         ],
         "short": [
           "HYPE"
@@ -15,7 +14,8 @@
       "long": [
         "TAO",
         "TRX",
-        "UNI"
+        "UNI",
+        "ZEC"
       ],
       "short": [
         "ADA",
