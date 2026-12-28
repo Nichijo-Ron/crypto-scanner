@@ -39,11 +39,9 @@
       },
       "os": {
         "1h": [
-          "AVAX",
           "BNB",
-          "BTC",
+          "ENA",
           "LINK",
-          "WLD",
           "WLFI",
           "XRP"
         ],
