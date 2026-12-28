@@ -41,14 +41,21 @@
           "AVAX",
           "BNB",
           "BTC",
+          "DOGE",
           "ENA",
+          "ETH",
+          "HYPE",
           "LINK",
           "ONDO",
+          "SOL",
           "SUI",
+          "WLD",
           "WLFI",
           "XRP"
         ],
-        "4h": [],
+        "4h": [
+          "ONDO"
+        ],
         "1d": [
           "ONDO",
           "WLFI"
