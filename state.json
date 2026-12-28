@@ -38,8 +38,15 @@
       },
       "os": {
         "1h": [
-          "VIRTUAL",
+          "AVAX",
+          "BNB",
+          "BTC",
+          "DOGE",
+          "ENA",
+          "LINK",
+          "SUI",
           "WLD",
+          "WLFI",
           "XRP"
         ],
         "4h": [],
