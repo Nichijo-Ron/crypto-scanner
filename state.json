@@ -4,12 +4,11 @@
     "เหรียญหลัก 1h": {
       "near": {
         "long": [],
-        "short": [
-          "TRX",
-          "ZEC"
-        ]
+        "short": []
       },
-      "long": [],
+      "long": [
+        "ZEC"
+      ],
       "short": [
         "ADA",
         "AVAX",
@@ -24,6 +23,7 @@
         "SOL",
         "SUI",
         "TAO",
+        "TRX",
         "UNI",
         "VIRTUAL",
         "WLD",
@@ -39,11 +39,7 @@
       },
       "os": {
         "1h": [
-          "LINK",
-          "ONDO",
-          "TAO",
-          "WLD",
-          "XRP"
+          "LINK"
         ],
         "4h": [
           "ONDO"
