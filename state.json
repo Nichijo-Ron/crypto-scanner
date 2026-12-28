@@ -4,7 +4,10 @@
     "เหรียญหลัก 1h": {
       "near": {
         "long": [],
-        "short": []
+        "short": [
+          "SOL",
+          "WLFI"
+        ]
       },
       "long": [
         "ZEC"
@@ -20,14 +23,12 @@
         "HYPE",
         "LINK",
         "ONDO",
-        "SOL",
         "SUI",
         "TAO",
         "TRX",
         "UNI",
         "VIRTUAL",
         "WLD",
-        "WLFI",
         "XRP"
       ]
     },
@@ -38,9 +39,7 @@
         "1d": []
       },
       "os": {
-        "1h": [
-          "LINK"
-        ],
+        "1h": [],
         "4h": [
           "ONDO"
         ],
