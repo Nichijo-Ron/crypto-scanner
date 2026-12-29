@@ -5,14 +5,13 @@
       "near": {
         "long": [
           "ETH",
-          "ONDO",
-          "SOL",
-          "WLD"
+          "SOL"
         ],
         "short": [
           "BTC",
           "HYPE",
-          "LINK",
+          "ONDO",
+          "WLD",
           "WLFI"
         ]
       },
@@ -23,8 +22,10 @@
       "short": [
         "ADA",
         "AVAX",
+        "BNB",
         "DOGE",
         "ENA",
+        "LINK",
         "SUI",
         "TAO",
         "TRX",
