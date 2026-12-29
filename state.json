@@ -6,11 +6,9 @@
         "long": [],
         "short": [
           "ADA",
-          "HYPE",
           "ONDO",
           "SOL",
-          "SUI",
-          "UNI"
+          "SUI"
         ]
       },
       "long": [
@@ -24,8 +22,10 @@
         "DOGE",
         "ENA",
         "ETH",
+        "HYPE",
         "LINK",
         "TAO",
+        "UNI",
         "VIRTUAL",
         "WLD",
         "WLFI",
@@ -34,16 +34,14 @@
     },
     "RSI OB/OS": {
       "ob": {
-        "1h": [
-          "ZEC"
-        ],
+        "1h": [],
         "4h": [],
         "1d": []
       },
       "os": {
         "1h": [
-          "HYPE",
-          "XRP"
+          "ENA",
+          "HYPE"
         ],
         "4h": [],
         "1d": [
