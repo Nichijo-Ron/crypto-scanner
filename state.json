@@ -6,13 +6,11 @@
         "long": [
           "BNB",
           "BTC",
+          "LINK",
           "SUI",
           "UNI"
         ],
-        "short": [
-          "LINK",
-          "XRP"
-        ]
+        "short": []
       },
       "long": [
         "ADA",
@@ -29,21 +27,22 @@
         "HYPE",
         "ONDO",
         "TAO",
-        "VIRTUAL"
+        "VIRTUAL",
+        "XRP"
       ]
     },
     "RSI OB/OS": {
       "ob": {
-        "1h": [
-          "ZEC"
-        ],
+        "1h": [],
         "4h": [
           "ZEC"
         ],
         "1d": []
       },
       "os": {
-        "1h": [],
+        "1h": [
+          "TAO"
+        ],
         "4h": [],
         "1d": [
           "ONDO",
