@@ -3,15 +3,18 @@
   "scans": {
     "เหรียญหลัก 1h": {
       "near": {
-        "long": [],
-        "short": [
+        "long": [
           "ADA",
+          "SOL",
+          "TRX"
+        ],
+        "short": [
           "ONDO",
-          "SOL"
+          "WLFI"
         ]
       },
       "long": [
-        "TRX",
+        "TAO",
         "ZEC"
       ],
       "short": [
@@ -27,7 +30,6 @@
         "UNI",
         "VIRTUAL",
         "WLD",
-        "WLFI",
         "XRP"
       ]
     },
